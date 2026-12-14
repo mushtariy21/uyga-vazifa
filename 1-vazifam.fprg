@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="vazifa - 1"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 07:44:52 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDM6NTY6NTYgIjsyNjUz"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDQ6MDc6NDMgIjsxOzI3NTQ="/>
+        <attribute name="edited" value="Tk07REVTS1RPUC1LRUs2MFVOOzIwMjYtMTItMTQ7IjA3OjQ0OjUyICI7MzsyNTI3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx, jami, yakuniy" type="Real" array="False" size=""/>
+            <declare name="soni" type="Integer" array="False" size=""/>
+            <output expression="&quot;maxsulot narxini kiriting&quot;" newline="True"/>
+            <input variable="narx"/>
+            <output expression="&quot;maxsulotni sonini kiriting&quot;" newline="True"/>
+            <input variable="soni"/>
+            <assign variable="jami" expression="narx * soni"/>
+            <assign variable="yakuniy" expression="jami - (jami * 15 / 100)"/>
+            <output expression="&quot;umumiy summa&quot;" newline="True"/>
+            <output expression="jami" newline="True"/>
+            <output expression="&quot;15% chegirmadan keyingi summa&quot;" newline="True"/>
+            <output expression="yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

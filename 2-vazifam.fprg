@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="2-vazifam"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 07:45:31 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDQ6MDc6NTcgIjsyNjUx"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDQ6NDU6MzQgIjsxOzI3NTY="/>
+        <attribute name="edited" value="Tk07REVTS1RPUC1LRUs2MFVOOzIwMjYtMTItMTQ7IjA3OjQ1OjMxICI7MTsyNTIz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="daqiqa, soat, qoldiq" type="Integer" array="False" size=""/>
+            <output expression="&quot;daqiqalar sonini kiriting&quot;" newline="True"/>
+            <input variable="daqiqa"/>
+            <assign variable="soat" expression="daqiqa / 60"/>
+            <assign variable="qoldiq" expression="daqiqa % 60"/>
+            <output expression="&quot;soat&quot;" newline="True"/>
+            <output expression="soat" newline="True"/>
+            <output expression="&quot;qolgan daqiqa&quot;" newline="True"/>
+            <output expression="qoldiq" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

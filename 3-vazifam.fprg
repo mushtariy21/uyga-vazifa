@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="3-vazifam"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 07:45:58 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDQ6NDU6NTIgIjsyNjQ4"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDQ6NTc6NTIgIjsxOzI3NTk="/>
+        <attribute name="edited" value="Tk07REVTS1RPUC1LRUs2MFVOOzIwMjYtMTItMTQ7IjA3OjQ1OjU4ICI7MTsyNTMy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="summa, yetgazish, yakuniy" type="Real" array="False" size=""/>
+            <output expression="&quot;xarid summasini kiriting&quot;" newline="True"/>
+            <input variable="summa"/>
+            <if expression="summa &gt;= 100000">
+                <then>
+                    <assign variable="yetgazish" expression="summa * 10 / 100"/>
+                </then>
+                <else>
+                    <assign variable="yetgazish" expression="0"/>
+                </else>
+            </if>
+            <assign variable="yakuniy" expression="summa + yetgazish"/>
+            <output expression="&quot;yetgazib berish narxi&quot;" newline="True"/>
+            <output expression="yetgazish" newline="True"/>
+            <output expression="&quot;yakuniy tolov&quot;" newline="True"/>
+            <output expression="yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

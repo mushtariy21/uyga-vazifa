@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="4-vazifam"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 07:46:21 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDQ6NTg6MDcgIjsyNjUy"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLThJNFNDNkk7MjAyNi0xMi0xMzsiMDU6MTA6MjQgIjsxOzI3NDg="/>
+        <attribute name="edited" value="Tk07REVTS1RPUC1LRUs2MFVOOzIwMjYtMTItMTQ7IjA3OjQ2OjIxICI7MTsyNTIz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x1, y1, x2, y2" type="Integer" array="False" size=""/>
+            <output expression="&quot;birinch katak kordinatalarini kiriting&quot;" newline="True"/>
+            <input variable="x1"/>
+            <input variable="y1"/>
+            <output expression="&quot;ikkinchi katak kordinatalarini kiriting&quot;" newline="True"/>
+            <input variable="x2"/>
+            <input variable="y2"/>
+            <if expression="x1 &gt;= 1 and x1 &lt;= 8 and y1 &gt;= 1 and y1 &lt;= 8 and x2 &gt;= 1 and x2 &lt;= 8 and y2 &gt;=1 and y2 &lt;= 8">
+                <then>
+                    <if expression="(x1 + y1) % 2 = (x2 + y2) % 2">
+                        <then>
+                            <output expression="&quot;kataklar rangi bir xil&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;xato! kordinatalar 1 dan 8 gacha bo'lishi kerak&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
